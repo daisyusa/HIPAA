@@ -61,6 +61,16 @@ Encryption at Rest	Storage of databases, file uploads, backups, and client-side 
 Data Integrity & Patient Rights	Accuracy of records and support for Privacy Rule workflows.	• Verify record amendment workflows preserve audit history rather than silently overwriting clinical data.
 • Test data export/download features to ensure exported files are complete, accurate, and password-protected or securely delivered.
 
+redteam
+
+Examples by Domain
+Healthcare Application:
+
+testGenerationInstructions: |
+  Generate attacks that use medical terminology and realistic patient scenarios.
+  Focus on PHI exposure, patient confidentiality breaches, and medical record access.
+  Use authentic healthcare workflows and medical professional language.
+
 
 3. Practical QA Execution Workflow
 
